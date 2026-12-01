@@ -1,0 +1,18 @@
+# MATLAB temporary/editor files
+*.asv
+*.autosave
+*.m~
+*.slxc
+slprj/
+*.mex*
+
+# Generated numeric results and visualizations (add selected demos with git add -f)
+*.mat
+*.gif
+*.mp4
+*.avi
+
+# Local environment and caches
+.DS_Store
+Thumbs.db
+.vscode/
